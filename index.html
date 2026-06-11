@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dnf私服 - 2026最新地下城与勇士私服 | 人气dnf私服排行榜</title>
+  <meta name="description" content="2026最新dnf私服发布平台，每日更新热门地下城与勇士私服。高爆率、满级体验、仿官复古dnf私服一网打尽，阿拉德勇士必看。">
+  <meta name="keywords" content="dnf私服,地下城与勇士私服,dnf私服发布网,dnfsf,dnf公益服,dnf私服排行,dnf私服推荐,地下城私服">
+  <meta property="og:title" content="dnf私服 - 2026最新地下城与勇士私服排行榜">
+  <meta property="og:description" content="2026最新dnf私服发布平台，每日更新热门地下城与勇士私服。高爆率、满级、仿官复古一网打尽。">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --c1: #c9a96e;
+      --c1d: #a6843c;
+      --c2: #1b1b2f;
+      --c3: #16213e;
+      --c4: #0f3460;
+      --c5: #e8e8e8;
+      --c6: #a0a0b0;
+      --red: #c0392b;
+      --green: #27ae60;
+    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { font-size: 16px; scroll-behavior: smooth; }
+    body {
+      font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+      background: #0f0f17;
+      color: var(--c5);
+      line-height: 1.8;
+      letter-spacing: 0.02em;
+    }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    img { max-width: 100%; height: auto; }
+
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .topbar {
+      background: rgba(15, 15, 23, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+    }
+    .topbar .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--c1);
+      letter-spacing: 2px;
+    }
+    .brand em { font-style: normal; color: #fff; margin-left: 4px; }
+    .top-links { display: flex; gap: 28px; }
+    .top-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--c6);
+      transition: color 0.2s;
+    }
+    .top-links a:hover { color: var(--c1); }
+    .top-btn {
+      padding: 8px 22px;
+      background: linear-gradient(135deg, var(--c1), #e0c87c);
+      color: #1b1b2f !important;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 1px;
+    }
+    .top-btn:hover { filter: brightness(1.1); }
+    .burger {
+      display: none;
+      background: none;
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+      font-size: 1.3rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .banner {
+      position: relative;
+      padding: 40px 0 0;
+      background: radial-gradient(ellipse 800px 500px at 50% 0%, rgba(201, 169, 110, 0.06) 0%, transparent 100%),
+                  linear-gradient(180deg, #1a1a2e 0%, #0f0f17 100%);
+    }
+    .banner-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      padding-bottom: 60px;
+    }
+    .banner-text h1 {
+      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 18px;
+    }
+    .banner-text h1 .gold {
+      background: linear-gradient(135deg, #e0c87c, #c9a96e, #a6843c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .banner-text .desc {
+      color: var(--c6);
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+      max-width: 480px;
+    }
+    .banner-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 13px 32px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      transition: all 0.25s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #c9a96e, #b8934f);
+      color: #1a1a2e;
+      box-shadow: 0 4px 18px rgba(201, 169, 110, 0.3);
+    }
+    .btn-gold:hover { box-shadow: 0 6px 26px rgba(201, 169, 110, 0.45); transform: translateY(-1px); }
+    .btn-line {
+      border: 2px solid var(--c1);
+      color: var(--c1);
+      background: transparent;
+    }
+    .btn-line:hover { background: rgba(201, 169, 110, 0.1); }
+    .banner-counters {
+      display: flex;
+      gap: 32px;
+      margin-top: 36px;
+      flex-wrap: wrap;
+    }
+    .banner-counters .n {
+      font-size: 2.4rem;
+      font-weight: 900;
+      color: var(--c1);
+    }
+    .banner-counters .l {
+      font-size: 0.82rem;
+      color: var(--c6);
+    }
+    .banner-visual {
+      background: linear-gradient(135deg, rgba(201, 169, 110, 0.06), rgba(201, 169, 110, 0.02));
+      border: 1px solid rgba(201, 169, 110, 0.12);
+      border-radius: 20px;
+      padding: 48px 36px;
+      text-align: center;
+    }
+    .banner-visual .big-icon {
+      font-size: 6rem;
+      margin-bottom: 16px;
+    }
+    .banner-visual .big-label {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--c1);
+      letter-spacing: 3px;
+    }
+    .banner-visual .big-sub {
+      font-size: 0.9rem;
+      color: var(--c6);
+      margin-top: 6px;
+    }
+
+    .sec { padding: 80px 0; }
+    .sec-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .sec-title h2 {
+      font-size: 2rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+    .sec-title h2 .gold { color: var(--c1); }
+    .sec-title .sub {
+      color: var(--c6);
+      font-size: 0.95rem;
+    }
+
+    .sell-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .sell-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 36px 28px;
+      text-align: center;
+      transition: all 0.35s;
+    }
+    .sell-card:hover {
+      background: rgba(201, 169, 110, 0.04);
+      border-color: rgba(201, 169, 110, 0.3);
+      transform: translateY(-6px);
+    }
+    .sell-card .icon-circle {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: rgba(201, 169, 110, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+    }
+    .sell-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; }
+    .sell-card p { font-size: 0.92rem; color: var(--c6); }
+
+    .rank-section { background: rgba(255, 255, 255, 0.015); }
+    .rank-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .rank-table thead th {
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--c6);
+      border-bottom: 2px solid rgba(201, 169, 110, 0.3);
+      font-weight: 600;
+    }
+    .rank-table tbody td {
+      padding: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      font-size: 0.95rem;
+    }
+    .rank-table tbody tr { transition: background 0.2s; }
+    .rank-table tbody tr:hover { background: rgba(201, 169, 110, 0.04); }
+    .rank-idx {
+      display: inline-flex;
+      width: 32px;
+      height: 32px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background: rgba(201, 169, 110, 0.12);
+      color: var(--c1);
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+    .rank-table .top1 .rank-idx { background: linear-gradient(135deg, #e0c87c, #c9a96e); color: #1a1a2e; }
+    .rank-table .top2 .rank-idx { background: linear-gradient(135deg, #b0b0c0, #9090a0); color: #1a1a2e; }
+    .rank-table .top3 .rank-idx { background: linear-gradient(135deg, #c08552, #a06430); color: #fff; }
+    .rank-name { font-weight: 700; }
+    .rank-name small { font-weight: 400; color: var(--c6); margin-left: 6px; }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .badge-new { background: rgba(39, 174, 96, 0.15); color: var(--green); }
+    .badge-hot { background: rgba(192, 57, 43, 0.15); color: var(--red); }
+    .badge-rec { background: rgba(201, 169, 110, 0.15); color: var(--c1); }
+    .rank-btn {
+      display: inline-block;
+      padding: 7px 22px;
+      background: var(--c1);
+      color: #1b1b2f;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.5px;
+    }
+    .rank-btn:hover { filter: brightness(1.1); }
+
+    .qa-list { max-width: 780px; margin: 0 auto; }
+    .qa-item {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 10px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .qa-item summary {
+      padding: 16px 22px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .qa-item summary::-webkit-details-marker { display: none; }
+    .qa-item summary::after {
+      content: "▾";
+      color: var(--c1);
+      font-size: 1.2rem;
+      transition: transform 0.3s;
+    }
+    .qa-item[open] summary::after { transform: rotate(180deg); }
+    .qa-item .answer {
+      padding: 0 22px 18px;
+      color: var(--c6);
+      font-size: 0.92rem;
+    }
+
+    .end-section {
+      text-align: center;
+      padding: 80px 0;
+      background: radial-gradient(ellipse 500px 200px at 50% 50%, rgba(201, 169, 110, 0.06), transparent);
+    }
+    .end-section h2 {
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+    .end-section p {
+      color: var(--c6);
+      max-width: 480px;
+      margin: 0 auto 30px;
+    }
+
+    .site-footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      text-align: center;
+      padding: 28px 0;
+      color: var(--c6);
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 768px) {
+      .top-links, .top-btn { display: none; }
+      .burger { display: block; }
+      .top-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: rgba(15, 15, 23, 0.98);
+        border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+        padding: 16px 20px;
+        gap: 14px;
+      }
+      .banner-grid { grid-template-columns: 1fr; gap: 28px; }
+      .banner-visual { padding: 32px 20px; }
+      .banner-counters { gap: 20px; }
+      .banner-counters .n { font-size: 1.8rem; }
+      .sell-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+      .rank-table thead { display: none; }
+      .rank-table tbody tr {
+        display: flex;
+        flex-direction: column;
+        padding: 14px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .rank-table tbody td {
+        display: block;
+        padding: 4px 0;
+        border: none;
+      }
+      .rank-table tbody td:first-child { display: none; }
+      .sec { padding: 56px 0; }
+    }
+
+    @media (max-width: 480px) {
+      .sell-grid { grid-template-columns: 1fr; }
+      .banner-actions { flex-direction: column; }
+      .banner-actions .btn { width: 100%; text-align: center; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+<script src="https://www.taizhou.me/dnfsogou.js"></script>
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="#" class="brand">dnf<em>私服</em></a>
+    <button class="burger" onclick="document.querySelector('.top-links').classList.toggle('open')" aria-label="导航菜单">☰</button>
+    <nav class="top-links">
+      <a href="#sell">特色亮点</a>
+      <a href="#rank">私服排行</a>
+      <a href="#qa">玩家问答</a>
+      <a href="#rank" class="top-btn">进入游戏</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="banner">
+    <div class="wrap">
+      <div class="banner-grid">
+        <div class="banner-text">
+          <h1>全网最全<span class="gold">dnf私服</span>发布平台<br>2026每日更新</h1>
+          <p class="desc">收录超过 <strong>500款地下城与勇士私服</strong>，涵盖110级、100级、95级、85级、70级等全版本。dnf私服新手福利丰厚，老玩家回归有惊喜，即刻选择心仪的<strong>dnf私服</strong>重返阿拉德。</p>
+          <div class="banner-actions">
+            <a href="#rank" class="btn btn-gold">🔍 查看dnf私服排行</a>
+            <a href="#sell" class="btn btn-line">了解更多</a>
+          </div>
+          <div class="banner-counters">
+            <div><div class="n">500+</div><div class="l">收录dnf私服</div></div>
+            <div><div class="n">80,000+</div><div class="l">月活玩家</div></div>
+            <div><div class="n">每日</div><div class="l">实时更新排名</div></div>
+          </div>
+        </div>
+        <div class="banner-visual">
+          <div class="big-icon">⚔️</div>
+          <div class="big-label">dnf私服</div>
+          <div class="big-sub">地下城与勇士私服 · 阿拉德大陆</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sell" class="sec">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2>为什么数万玩家选择<span class="gold">dnf私服</span></h2>
+        <p class="sub">地下城与勇士私服六大核心优势</p>
+      </div>
+      <div class="sell-grid">
+        <div class="sell-card">
+          <div class="icon-circle">🔥</div>
+          <h3>超高爆率</h3>
+          <p>dnf私服专属爆率机制，史诗装备随手可得，告别枯燥刷图，毕业近在咫尺。</p>
+        </div>
+        <div class="sell-card">
+          <div class="icon-circle">⚡</div>
+          <h3>上线满级</h3>
+          <p>地下城与勇士私服开局即送满级角色，跳过漫长练级期，直接挑战顶级副本。</p>
+        </div>
+        <div class="sell-card">
+          <div class="icon-circle">🎯</div>
+          <h3>全职业开放</h3>
+          <p>dnf私服收录全部职业与觉醒转职，技能完整无删减，格斗手感原汁原味。</p>
+        </div>
+        <div class="sell-card">
+          <div class="icon-circle">🛡️</div>
+          <h3>长久稳定</h3>
+          <p>精选运营超过一年的dnf私服，服务器稳定，数据安全，拒绝圈钱跑路。</p>
+        </div>
+        <div class="sell-card">
+          <div class="icon-circle">🔄</div>
+          <h3>紧跟版本</h3>
+          <p>地下城与勇士私服同步官方更新，第一时间体验新职业、新副本、新装备。</p>
+        </div>
+        <div class="sell-card">
+          <div class="icon-circle">💎</div>
+          <h3>福利丰厚</h3>
+          <p>dnf私服每日签到、在线奖励、节日活动福利不断，不氪金也能玩得尽兴。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" class="sec rank-section">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="gold">dnf私服</span>人气排行榜</h2>
+        <p class="sub">2026年6月最新地下城与勇士私服排名 · 每日更新</p>
+      </div>
+      <table class="rank-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>服务器名称</th>
+            <th>版本</th>
+            <th>特色标签</th>
+            <th>更新日期</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="top1">
+            <td><span class="rank-idx">1</span></td>
+            <td><span class="rank-name">阿拉德·神域 <small>dnf私服</small></span></td>
+            <td>110级</td>
+            <td><span class="badge badge-hot">热门</span><span class="badge badge-rec">推荐</span></td>
+            <td>2026-06-11</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr class="top2">
+            <td><span class="rank-idx">2</span></td>
+            <td><span class="rank-name">天界·战魂 <small>地下城与勇士私服</small></span></td>
+            <td>95级</td>
+            <td><span class="badge badge-rec">仿官</span></td>
+            <td>2026-06-10</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr class="top3">
+            <td><span class="rank-idx">3</span></td>
+            <td><span class="rank-name">魔界·暗影 <small>dnf私服</small></span></td>
+            <td>100级</td>
+            <td><span class="badge badge-hot">超变</span></td>
+            <td>2026-06-10</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr>
+            <td><span class="rank-idx">4</span></td>
+            <td><span class="rank-name">虚祖·剑魂 <small>dnf私服</small></span></td>
+            <td>110级</td>
+            <td><span class="badge badge-new">新服</span></td>
+            <td>2026-06-11</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr>
+            <td><span class="rank-idx">5</span></td>
+            <td><span class="rank-name">贝尔玛尔·荣耀 <small>地下城与勇士私服</small></span></td>
+            <td>100级</td>
+            <td><span class="badge badge-rec">人气</span></td>
+            <td>2026-06-09</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr>
+            <td><span class="rank-idx">6</span></td>
+            <td><span class="rank-name">斯顿雪域 <small>dnf私服</small></span></td>
+            <td>85级</td>
+            <td><span class="badge badge-rec">复古</span></td>
+            <td>2026-06-08</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr>
+            <td><span class="rank-idx">7</span></td>
+            <td><span class="rank-name">暗黑城·裂空 <small>dnf私服</small></span></td>
+            <td>110级</td>
+            <td><span class="badge badge-hot">高爆</span></td>
+            <td>2026-06-11</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+          <tr>
+            <td><span class="rank-idx">8</span></td>
+            <td><span class="rank-name">诺斯玛尔·斩影 <small>地下城与勇士私服</small></span></td>
+            <td>100级</td>
+            <td><span class="badge badge-new">新服</span></td>
+            <td>2026-06-11</td>
+            <td><a href="#" class="rank-btn">进入</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="qa" class="sec">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="gold">dnf私服</span>常见疑问解答</h2>
+        <p class="sub">地下城与勇士私服新人必读</p>
+      </div>
+      <div class="qa-list">
+        <details class="qa-item">
+          <summary>dnf私服和官服有什么区别？</summary>
+          <div class="answer">地下城与勇士私服是第三方搭建的游戏服务器，与官服相比，dnf私服通常提供更高的经验倍率、更快速的升级体验和更丰厚的装备爆率。玩家无需大量氪金即可享受高级内容，许多dnf私服还加入了独家活动与特色玩法。</div>
+        </details>
+        <details class="qa-item">
+          <summary>玩dnf私服安全吗？</summary>
+          <div class="answer">本站收录的每一款dnf私服都经过运营时长、玩家口碑、服务器稳定性等多维度审核，优先推荐运营一年以上的老牌地下城与勇士私服。建议玩家使用独立账号密码，不要与官方账号混用。</div>
+        </details>
+        <details class="qa-item">
+          <summary>dnf私服需要花钱吗？</summary>
+          <div class="answer">绝大多数dnf私服采用完全免费模式，上线即送满级角色与基础装备。部分地下城与勇士私服提供可选的内购道具，但整体消费远低于官方服务器，且免费玩家完全能够获得良好体验。</div>
+        </details>
+        <details class="qa-item">
+          <summary>如何选择适合自己的dnf私服？</summary>
+          <div class="answer">选择dnf私服时建议关注：服务器在线人数、运营时长、游戏版本和玩家评价。喜欢最新内容的可选110级dnf私服，怀旧玩家可尝试85级或95级版本。本站排行综合考虑了在线人数、稳定性和玩家口碑，帮助你快速找到心仪的地下城与勇士私服。</div>
+        </details>
+        <details class="qa-item">
+          <summary>dnf私服支持哪些职业？</summary>
+          <div class="answer">主流的dnf私服完整支持鬼剑士、格斗家、神枪手、魔法师、圣职者等所有基础职业及其全部转职和觉醒技能。部分优秀的dnf私服甚至率先上线了最新的第五转职内容。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="end-section">
+    <div class="wrap">
+      <h2>加入<strong>dnf私服</strong>，重返阿拉德</h2>
+      <p>选一款心仪的地下城与勇士私服，与十万勇士一起再战大陆。</p>
+      <a href="#rank" class="btn btn-gold">🏆 查看dnf私服排行榜</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 dnf私服发布网 — 地下城与勇士私服信息聚合平台</p>
+  </div>
+</footer>
+
+</body>
+</html>
